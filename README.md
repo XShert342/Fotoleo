@@ -48,7 +48,6 @@ Las contribuciones son bienvenidas. Antes de enviar cambios:
 2. Realiza cambios pequeños y enfocados.
 3. Documenta las nuevas funcionalidades o configuraciones.
 4. Abre una solicitud de cambios para revisión.
-5. Eso no te importa
 
 ## Licencia
 
