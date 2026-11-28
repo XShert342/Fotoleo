@@ -6,11 +6,13 @@ Repositorio inicial del proyecto **Fotoleo**.
 
 ## Contenido
 
-- [Estado del proyecto](#estado-del-proyecto)
-- [Primeros pasos](#primeros-pasos)
-- [Estructura prevista](#estructura-prevista)
-- [Contribuciones](#contribuciones)
-- [Licencia](#licencia)
+- [Fotoleo](#fotoleo)
+  - [Contenido](#contenido)
+  - [Estado del proyecto](#estado-del-proyecto)
+  - [Primeros pasos](#primeros-pasos)
+  - [Estructura prevista](#estructura-prevista)
+  - [Contribuciones](#contribuciones)
+  - [Licencia](#licencia)
 
 ## Estado del proyecto
 
@@ -34,7 +36,8 @@ La estructura del proyecto se irá completando junto con el desarrollo:
 ```text
 github-fotoleo/
 ├── README.md
-└── (archivos y carpetas del proyecto)
+├── style.css
+└── index.html
 ```
 
 ## Contribuciones
