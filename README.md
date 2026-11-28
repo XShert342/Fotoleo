@@ -6,11 +6,13 @@ Repositorio inicial del proyecto **Fotoleo**.
 
 ## Contenido
 
-- [Estado del proyecto](#estado-del-proyecto)
-- [Primeros pasos](#primeros-pasos)
-- [Estructura prevista](#estructura-prevista)
-- [Contribuciones](#contribuciones)
-- [Licencia](#licencia)
+- [Fotoleo](#fotoleo)
+  - [Contenido](#contenido)
+  - [Estado del proyecto](#estado-del-proyecto)
+  - [Primeros pasos](#primeros-pasos)
+  - [Estructura prevista](#estructura-prevista)
+  - [Contribuciones](#contribuciones)
+  - [Licencia](#licencia)
 
 ## Estado del proyecto
 
@@ -45,7 +47,7 @@ Las contribuciones son bienvenidas. Antes de enviar cambios:
 2. Realiza cambios pequeños y enfocados.
 3. Documenta las nuevas funcionalidades o configuraciones.
 4. Abre una solicitud de cambios para revisión.
-
+5. eso no le importa
 ## Licencia
 
 Todavía no se ha definido una licencia para este proyecto. Añade una licencia antes de distribuir o reutilizar el código.
